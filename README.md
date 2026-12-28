@@ -1,8 +1,6 @@
 # Seaborn-Data-Visualization
 Data visualization practice using Seaborn on the Penguins dataset (scatter, joint, box, violin, KDE, heatmap, and pair plots).
 
-# Seaborn Data Visualization
-
 A hands-on Python notebook exploring statistical data visualization using **Seaborn** on the built-in **Penguins** dataset.
 
 ## Dataset
